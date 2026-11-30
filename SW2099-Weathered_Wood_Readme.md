@@ -1,8 +1,8 @@
-SW2099-Weathered_Wood_v1_w259_P.pak
+SW2099-Weathered_Wood_v1_w260_P.pak
 ----------------------------------------------------------------------
 Mod Version: 1
 
-Compatible with Icarus Version: Rev. 3.0.37.160033 (Week: 259)
+Compatible with Icarus Version: Rev. 3.0.38.160489 (Week: 260)
 
 ## Description:
 - Changes the Interior Wood in the Game to a Weathered Grey Look
@@ -58,6 +58,8 @@ Usually the server settings/mods will override anything running on the local cli
 - Youtube Channel: [Icarus - ShadowWolf2099](https://www.youtube.com/@Icarus-ShadowWolf2099) 
 
 Enjoy Prospectors!
+
+
 
 
 

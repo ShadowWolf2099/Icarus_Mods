@@ -1,8 +1,8 @@
-SW2099-Powered_Electric_Timer_v1_w259_P.pak
+SW2099-Powered_Electric_Timer_v1_w260_P.pak
 ----------------------------------------------------------------------
 Mod Version: 1
 
-Compatible with Icarus Version: Rev. 3.0.37.160033 (Week: 259)
+Compatible with Icarus Version: Rev. 3.0.38.160489 (Week: 260)
 
 ## Description:
 - SW2099 Powered Electric Timer 1-Powered Electrical Switch that can be set with on and off with 2 timers
@@ -57,6 +57,8 @@ How To Contact Me:
 - Youtube Channel: [Icarus - ShadowWolf2099](https://www.youtube.com/@Icarus-ShadowWolf2099) 
 
 Enjoy Prospectors!
+
+
 
 
 
