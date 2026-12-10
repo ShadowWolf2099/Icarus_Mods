@@ -1,8 +1,8 @@
-SW2099-Hunting_Tower_Suspension_Bridge_v1_w261_P.pak
+SW2099-Hunting_Tower_Suspension_Bridge_v1_w262_P.pak
 ----------------------------------------------------------------------
 Mod Version: 1
 
-Compatible with Icarus Version: Rev. 3.0.39.161024 (Week: 261)
+Compatible with Icarus Version: Rev. 3.1.0.161482 (Week: 262)
 
 ## Description:
 This mod provides the tools for building Suspension Bridges between 2 Hunting Tower's.
@@ -57,6 +57,8 @@ How To Contact Me:
 - Youtube Channel: [Icarus - ShadowWolf2099](https://www.youtube.com/@Icarus-ShadowWolf2099) 
 
 Enjoy Prospectors!
+
+
 
 
 
